@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillSwap | Learn Anything by Teaching Something</title>
+    <meta name="description" content="Exchange your skills with others in a modern, moneyless platform.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo" id="nav-logo">Skill<span>Swap</span></div>
+        <div class="nav-links">
+            <button class="btn btn-secondary" onclick="showSection('home')">Home</button>
+            <button class="btn btn-secondary" onclick="showSection('browse')">Browse</button>
+            <button class="btn btn-primary" onclick="showSection('offer')">Offer a Skill</button>
+        </div>
+    </nav>
+
+    <main id="app-container">
+        <!-- Home Section -->
+        <section id="home" class="view">
+            <div class="hero">
+                <div class="hero-content">
+                    <h1>Learn Anything by <span class="text-gradient">Teaching</span> Something</h1>
+                    <p>SkillSwap is a community where knowledge is the only currency. Share your expertise and pick up new skills from passionate learners around the world.</p>
+                    <div class="hero-btns">
+                        <button class="btn btn-primary btn-lg" onclick="showSection('offer')">Offer a Skill</button>
+                        <button class="btn btn-outline btn-lg" onclick="showSection('browse')">Find a Skill</button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="assets/hero-illustration.png" alt="Skill Sharing Illustration" id="hero-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Offer Skill Section -->
+        <section id="offer" class="view hidden">
+            <div class="container container-sm">
+                <div class="card form-card">
+                    <h2>Share Your Talent</h2>
+                    <p class="subtitle">Fill out the form below to become a mentor and find your match.</p>
+                    <form id="skill-form">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" placeholder="Enter your name" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="offer-skill">Skill you can Teach</label>
+                                <input type="text" id="offer-skill" placeholder="e.g. Python, Cooking" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="want-skill">Skill you want to Learn</label>
+                                <input type="text" id="want-skill" placeholder="e.g. Design, Piano" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="experience">Your Experience Level</label>
+                            <select id="experience" required>
+                                <option value="" disabled selected>Select level</option>
+                                <option value="Beginner">Beginner</option>
+                                <option value="Intermediate">Intermediate</option>
+                                <option value="Expert">Expert</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Post Skill Swap</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Browse Skills Section -->
+        <section id="browse" class="view hidden">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Available Skill Swaps</h2>
+                    <div class="search-bar">
+                        <input type="text" id="skill-search" placeholder="Search by skill...">
+                    </div>
+                </div>
+                <div id="skills-grid" class="grid">
+                    <!-- Cards will be injected here -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Connect Popup Modal -->
+    <div id="connect-modal" class="modal hidden">
+        <div class="modal-content card">
+            <button class="close-btn" onclick="closeModal()">&times;</button>
+            <div id="modal-body">
+                <!-- Content injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div id="toast" class="toast hidden"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
