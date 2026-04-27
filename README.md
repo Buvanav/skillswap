@@ -4,7 +4,6 @@
 
 SkillSwap is a modern, moneyless platform designed to foster community learning. It allows users to trade their expertise for new skills without the need for financial transactions. Whether you're a Python expert looking to learn Italian cooking or a classical pianist wanting to dive into UI/UX design, SkillSwap helps you find your perfect match.
 
-![SkillSwap Hero](assets/hero-illustration.png)
 
 ## ✨ Features
 
@@ -42,14 +41,4 @@ You only need a modern web browser to run SkillSwap.
    python -m http.server 8000
    ```
 
-## 📸 Screenshots
 
-*(Add your screenshots here after deployment)*
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
-Built with ❤️ for passionate learners.
